@@ -1,0 +1,74 @@
+@layer reset, base, components;
+
+@font-face {
+  font-family: 'Hanken Grotesk';
+  src: url('/assets/fonts/HankenGrotesk-VariableFont_wght.ttf') format('truetype-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body,
+  h1,
+  h2,
+  p,
+  ul {
+    margin: 0;
+  }
+
+  ul {
+    padding: 0;
+    list-style: none;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  button {
+    font: inherit;
+    cursor: pointer;
+    border: 0;
+    background: none;
+    padding: 0;
+  }
+}
+
+@layer base {
+  :root {
+    --color-reaction: oklch(0.6843 0.2045 24.3);
+    --color-memory: oklch(0.8139 0.1654 75.39);
+    --color-verbal: oklch(0.7085 0.1426 168.5);
+    --color-visual: oklch(0.4208 0.2542 265.77);
+
+    --gradient-bg-start: oklch(0.5884 0.2364 285.76);
+    --gradient-bg-end: oklch(0.4611 0.2661 270.02);
+
+    --gradient-circle-start: oklch(0.4388 0.2322 283.49);
+    --gradient-circle-end: oklch(0.4102 0.2416 269.47 / 0%);
+
+    --color-white: oklch(1 0 0);
+    --color-pale-blue: oklch(0.9575 0.02 265.9);
+    --color-light-lavender: oklch(0.8491 0.0778 285.38);
+    --color-dark-gray-blue: oklch(0.3576 0.0549 268.3);
+  }
+
+  html {
+    font-family: 'Hanken Grotesk', system-ui, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  body {
+    color: var(--color-dark-gray-blue);
+    background: var(--color-pale-blue);
+  }
+}

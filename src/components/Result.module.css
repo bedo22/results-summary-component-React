@@ -1,0 +1,54 @@
+@layer components {
+  .result {
+    background: linear-gradient(180deg, var(--gradient-bg-start), var(--gradient-bg-end));
+    color: var(--color-white);
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-light-lavender);
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.05em;
+  }
+
+  .score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    background-color: var(--gradient-circle-start);
+    background: radial-gradient(circle, var(--gradient-circle-start), var(--gradient-circle-end));
+    margin: 0 auto 1.75rem;
+  }
+
+  .scoreNumber {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1;
+  }
+
+  .scoreOf {
+    font-size: 0.875rem;
+    color: var(--color-light-lavender);
+    font-weight: 700;
+  }
+
+  .rating {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  .description {
+    color: var(--color-light-lavender);
+    font-size: 0.875rem;
+    max-width: 18rem;
+    margin: 0 auto;
+  }
+}

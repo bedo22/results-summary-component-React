@@ -1,0 +1,38 @@
+@layer components {
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    background: oklch(from var(--cat-color) l c h / 0.1);
+    color: var(--cat-color);
+  }
+
+  .icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+  }
+
+  .category {
+    font-weight: 500;
+  }
+
+  .score {
+    margin-left: auto;
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+    color: var(--color-dark-gray-blue);
+  }
+
+  .score strong {
+    font-weight: 700;
+  }
+
+  .scoreSuffix {
+    color: var(--color-light-lavender);
+    font-weight: 700;
+  }
+}
